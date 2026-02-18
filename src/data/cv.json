@@ -1,0 +1,110 @@
+{
+    "personalInfo": {
+        "name": "Sradhanjali Panigrahi",
+        "title": "B.Tech Student | Data Science & AI Enthusiast",
+        "email": "sradha.panigrahi2006@gmail.com",
+        "location": "Berhampur, India",
+        "phone": "+91-8260336049",
+        "summary": "B.Tech Computer Science student specializing in Data Science at NIST University (CGPA: 8.6). Passionate about Machine Learning, Computer Vision, and Deep Learning, with hands-on experience in hybrid CNN+ViT models.",
+        "about": "I am a Computer Science undergraduate specializing in Data Science. My academic focus includes Data Structures, Algorithms, Linear Algebra, and DBMS. I am actively involved in the Artificial Intelligence & Global Innovation Center (AIGIC Lab) as a Core Member, contributing to technical discussions and AI/ML projects.",
+        "social": {
+            "linkedin": "https://linkedin.com/in/sradhanjali-panigrahi-85b11631b",
+            "email": "mailto:sradha.panigrahi2006@gmail.com"
+        }
+    },
+    "skills": [
+        {
+            "category": "Languages",
+            "items": [
+                "Python",
+                "C",
+                "Java",
+                "Shell"
+            ]
+        },
+        {
+            "category": "ML/AI Libraries",
+            "items": [
+                "NumPy",
+                "Pandas",
+                "scikit-learn",
+                "PyTorch",
+                "OpenCV"
+            ]
+        },
+        {
+            "category": "Tools",
+            "items": [
+                "Jupyter Notebook",
+                "Google Colab",
+                "VS Code",
+                "Anaconda"
+            ]
+        },
+        {
+            "category": "Coursework",
+            "items": [
+                "Data Structures",
+                "Algorithms",
+                "Linear Algebra",
+                "DBMS",
+                "Discrete Mathematics"
+            ]
+        }
+    ],
+    "experience": [
+        {
+            "id": 1,
+            "role": "Core Member",
+            "company": "Artificial Intelligence & Global Innovation Center (AIGIC Lab)",
+            "duration": "2025 – Present",
+            "description": "Contributing to AI/ML activities, collaboration on projects, and technical discussions."
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "title": "Lightweight CNN + Vision Transformer Model",
+            "description": "Developing a hybrid CNN + ViT model for efficient visual recognition. Studying attention mechanisms and efficiency–accuracy trade-offs.",
+            "techStack": [
+                "PyTorch",
+                "OpenCV",
+                "NumPy"
+            ],
+            "demoLink": "#",
+            "githubLink": "#",
+            "image": null
+        }
+    ],
+    "education": [
+        {
+            "id": 1,
+            "degree": "B.Tech in Computer Science (Data Science)",
+            "institution": "NIST University, Berhampur",
+            "year": "2024 – 2028",
+            "score": "CGPA: 8.6"
+        },
+        {
+            "id": 2,
+            "degree": "Intermediate (Class XII)",
+            "institution": "Delhi Public Senior Secondary College, CBSE",
+            "year": "2024"
+        },
+        {
+            "id": 3,
+            "degree": "Matriculation (Class X)",
+            "institution": "K.C. Public School, CBSE",
+            "year": "2022"
+        }
+    ],
+    "certifications": [
+        "Python 101 for Data Science — IBM Cognitive Class (2025)",
+        "30-Day MasterClass in Data Analytics — NoviTech R&D Pvt. Ltd. (2025)",
+        "Python Programming Training — CTTC, Bhubaneswar (2025)",
+        "C Essentials 1 — Cisco Networking Academy (2025)"
+    ],
+    "chatbot": {
+        "welcomeMessage": "Hi! I'm Sradhanjali's portfolio assistant. I can tell you about her work in AI/ML, her projects like the Lightweight CNN/ViT model, or her skills in Python and PyTorch.",
+        "fallbackMessage": "I don't have that specific information in my records. Feel free to contact Sradhanjali directly at sradha.panigrahi2006@gmail.com."
+    }
+}

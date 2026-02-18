@@ -1,0 +1,36 @@
+
+
+Sradhanjali Panigrahi
+ +91-8260336049# sradha.panigrahi2006@gmail.com
+# sradhanjali.panigrahi.cse.2024@nist.edu
+ï linkedin.com/in/sradhanjali-panigrahi-85b11631b
+Education
+B.Tech in Computer Science (Data Science)
+NIST University, Berhampur2024–2028
+CGPA: 8.6
+Intermediate (Class XII)
+Delhi Public Senior Secondary College, CBSE2024
+Matriculation (Class X)
+K.C. Public School, CBSE2022
+Projects
+Lightweight CNN + Vision Transformer Model (Ongoing)2026-Present
+Hybrid model for efficient visual recognition
+•  Developing a CNN + ViT model for visual tasks
+•  Studying attention mechanisms and efficiency–accuracy trade-offs
+•  Tools:  PyTorch, OpenCV, NumPy
+Technical Skills
+•  Languages:  Python, C, Java, Shell
+•  ML Libraries:  NumPy, Pandas, scikit-learn, PyTorch, OpenCV
+•  Tools:  Jupyter Notebook, Google Colab, VS Code, Anaconda
+•  Coursework: Data Structures, Algorithms, Linear Algebra, Probability & Statistics, DBMS,
+Discrete Mathematics
+•  Interests:  Machine Learning, Computer Vision, Deep Learning
+Certifications
+•  Python 101 for Data Science — IBM Cognitive Class2025
+•  30-Day MasterClass in Data Analytics — NoviTech R&D Pvt.  Ltd.2025
+•  Python Programming Training — CTTC, Bhubaneswar2025
+•  C Essentials 1 — Cisco Networking Academy2025
+Positions of Responsibility
+•  Core Member — Artificial Intelligence & Global Innovation Center (AIGIC Lab)
+2025–Present
+Contributing to AI/ML activities, collaboration on projects, and technical discussions.
